@@ -17,12 +17,14 @@
   .sub { color: #9aa0a6; font-size: 13px; margin: 0 0 16px; }
   .sub a { color: #8ab4f8; text-decoration: none; }
   #board {
-    display: grid; grid-template-columns: repeat(8, 1fr); aspect-ratio: 1;
+    display: grid; grid-template-columns: repeat(8, 1fr); grid-template-rows: repeat(8, 1fr);
+    aspect-ratio: 1;
     border: 2px solid #3c4043; border-radius: 4px; overflow: hidden; user-select: none;
     touch-action: manipulation;
   }
   .sq {
     position: relative; display: flex; align-items: center; justify-content: center;
+    min-width: 0; min-height: 0; overflow: hidden;
     font-size: clamp(24px, 8vmin, 46px); line-height: 1; cursor: pointer;
   }
   .light { background: #d8d2c4; }
